@@ -7,3 +7,8 @@ I'm not this library owner (creator), I just ported it to python 3, so don't ask
 
 For more info look at [MySQL for Python](http://sourceforge.net/projects/mysql-python/)
 
+
+***
+
+### How to [Install on Linux](Install on Linux)
+### [Usage example](Usage example)
