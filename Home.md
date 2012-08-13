@@ -1,7 +1,7 @@
 Welcome to the MySQL for Python 3 wiki!
 
-### How to [Install on Linux](Install on Linux)
-### [Usage example](Usage example)
+### How to [Install on Linux](https://github.com/davispuh/MySQL-for-Python-3/wiki/Install-on-Linux)
+### [Usage example](https://github.com/davispuh/MySQL-for-Python-3/wiki/Usage example)
 
 ***
 
