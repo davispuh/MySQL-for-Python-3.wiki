@@ -3,6 +3,7 @@ Welcome to the MySQL for Python 3 wiki!
 ### How to [Install on Windows](https://github.com/davispuh/MySQL-for-Python-3/wiki/Install-on-Windows)
 ### How to [Install on Linux](https://github.com/davispuh/MySQL-for-Python-3/wiki/Install-on-Linux)
 ### [Usage example](https://github.com/davispuh/MySQL-for-Python-3/wiki/Usage example)
+### [[Differences from MySQL lib for Python 2]]
 
 ***
 
