@@ -1,0 +1,3 @@
+* In this library `{}` string formating is used instead of `%` like was
+* Everything is already in unicode, so there's `connection.use_unicode` property have been removed
+* Maybe some other changes...
