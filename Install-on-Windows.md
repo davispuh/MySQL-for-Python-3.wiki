@@ -22,7 +22,7 @@ Visual Studio Express and Visual C++ Express doesn't come with x64 compliers so 
 7. Install [Microsoft Windows SDK](http://www.microsoft.com/en-us/download/details.aspx?id=8279). Make sure you check "Visual C++ Compilers" and "Windows Headers and Libraries" (under Windows Native Code Development)
 8. Download and extract [MySQL for Python 3](https://github.com/davispuh/MySQL-for-Python-3/tags)
 9. Open `site.cfg` with editor which understands LF line endings (ie. WordPad). And change `mysql_location` to point to MySQL Server root directory. (In case using ZIP Archive to extracted folder)
-10. Navigate to `Start Menu -> Microsoft Windows SDK` and run `Windows SDK Command Prompt`
+10. Navigate to `Start Menu -> Microsoft Windows SDK` and run `Windows SDK Command Prompt` (or `Developer Command Prompt`)
 11. If you haven't put python in PATH you can temporary set it with `set PATH=location\to\python\;%PATH%` (or you can edit `win_build.cmd` with full path to python)
 12. Now finally install it by launching `win_build` in opened command-line.
 13. You can test if it was successfully installed by opening python and typing `import MySQLdb` (it shouldn't say anything if import was successful)
