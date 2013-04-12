@@ -18,14 +18,14 @@ Visual Studio Express and Visual C++ Express doesn't come with x64 compliers so 
 3. Check if `python` works (Note. `python` (`python.exe`) refers to Python 3)
 4. Install [distribute](http://pypi.python.org/pypi/distribute/).
 5. Install [MySQL Server](http://www.mysql.com/downloads/mysql/). I suggest use MSI Installer, but it's also possible to use ZIP Archive if you don't want to install server, but just compile lib.
-6. Open `site.cfg` with editor which understands LF line endings (ie. WordPad). And change `mysql_location` to point to MySQL Server root directory. (In case using ZIP Archive to extracted folder)
-7. Install [Microsoft .NET Framework](http://www.microsoft.com/en-us/download/details.aspx?id=17851)
-8. Install [Microsoft Windows SDK](http://www.microsoft.com/en-us/download/details.aspx?id=8279). Make sure you check "Visual C++ Compilers" and "Windows Headers and Libraries" (under Windows Native Code Development)
-9. Download and extract [MySQL for Python 3](https://github.com/davispuh/MySQL-for-Python-3/downloads)
+6. Install [Microsoft .NET Framework](http://www.microsoft.com/en-us/download/details.aspx?id=17851)
+7. Install [Microsoft Windows SDK](http://www.microsoft.com/en-us/download/details.aspx?id=8279). Make sure you check "Visual C++ Compilers" and "Windows Headers and Libraries" (under Windows Native Code Development)
+8. Download and extract [MySQL for Python 3](https://github.com/davispuh/MySQL-for-Python-3/tags)
+9. Open `site.cfg` with editor which understands LF line endings (ie. WordPad). And change `mysql_location` to point to MySQL Server root directory. (In case using ZIP Archive to extracted folder)
 10. Navigate to `Start Menu -> Microsoft Windows SDK` and run `Windows SDK Command Prompt`
 11. If you haven't put python in PATH you can temporary set it with `set PATH=location\to\python\;%PATH%` (or you can edit `win_build.cmd` with full path to python)
-23. Now finally install it by launching `win_build` in opened command-line.
-8. You can test if it was successfully installed by opening python and typing `import MySQLdb` (it shouldn't say anything if import was successful)
+12. Now finally install it by launching `win_build` in opened command-line.
+13. You can test if it was successfully installed by opening python and typing `import MySQLdb` (it shouldn't say anything if import was successful)
 
 
 ### Basic check
