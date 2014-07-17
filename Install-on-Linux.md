@@ -14,6 +14,7 @@
 `sudo apt-get install libmysqlclient-dev`
 
 You can install it directly from git with pip
+
 `pip install git+git://github.com/davispuh/MySQL-for-Python-3`
 
 Or manually
