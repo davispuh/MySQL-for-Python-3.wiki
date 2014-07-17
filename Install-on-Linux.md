@@ -1,26 +1,26 @@
 ## Requirements
 * Python 3 and headers (packages: python3 and python3-dev)
-* [distribute](http://pypi.python.org/pypi/distribute/)
 * `mysql_config` utility along with MySQL headers (libmysqlclient-dev package)
 * compiler and linker
-* [MySQL for Python 3 tarball](https://github.com/davispuh/MySQL-for-Python-3/downloads)
+* Optionally [MySQL for Python 3 tarball](https://github.com/davispuh/MySQL-for-Python-3/downloads)
 
 (MySQL server nor client aren't required, in case your MySQL server are on another machine)
 
 ## Step by step
-1. Install Python 3 and also Python 3 headers
+* Install Python 3 and also Python 3 headers
 `sudo apt-get install python3 python3-dev`
-2. check if `python3` works
-3. download and install [distribute](http://pypi.python.org/pypi/distribute/).
-easiest way
-`wget http://python-distribute.org/distribute_setup.py`
-then `python3 distribute_setup.py`
-4. install libmysqlclient-dev package and it's dependencies. which will contain `mysql_config` and MySQL headers. Also as dependencies gcc will be installed.
+* check if `python3` works
+* install libmysqlclient-dev package and it's dependencies. which will contain `mysql_config` and MySQL headers. Also as dependencies gcc will be installed.
 `sudo apt-get install libmysqlclient-dev`
-5. download [MySQL for Python 3 tarball](https://github.com/davispuh/MySQL-for-Python-3/downloads)
-6. extract it
-7. and now finally install it with `python3 setup.py install`
-8. can test if it was successfully installed by opening python3 and `import MySQLdb`
+
+You can install it directly from git with pip
+`pip install git+git://github.com/davispuh/MySQL-for-Python-3`
+
+Or manually
+* download [MySQL for Python 3 tarball](https://github.com/davispuh/MySQL-for-Python-3/releases)
+* extract it
+* and now finally install it with `python3 setup.py install`
+* can test if it was successfully installed by opening python3 and `import MySQLdb`
 
 
 ### Basic check
