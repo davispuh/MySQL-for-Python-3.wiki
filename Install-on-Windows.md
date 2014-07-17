@@ -13,9 +13,9 @@
 5. Install [Visual Studio for Windows Desktop](http://www.visualstudio.com/downloads/download-visual-studio-vs)
 6. Download and extract [MySQL for Python 3](https://github.com/davispuh/MySQL-for-Python-3/releases)
 7. Open [Developer Command Prompt](http://msdn.microsoft.com/en-us/library/bb384838.aspx)
-11. If you haven't put python in PATH you can temporary set it with `set PATH=location\to\python\;%PATH%` (or you can edit `win_build.cmd` with full path to python)
-12. Now finally install it by launching `win_build` in opened command-line.
-13. You can test if it was successfully installed by opening python and typing `import MySQLdb` (it shouldn't say anything if import was successful)
+8. If you haven't put python in PATH you can temporary set it with `set PATH=location\to\python\;%PATH%` (or you can edit `win_build.cmd` with full path to python)
+9. Now finally install it by launching `win_build` in opened command-line.
+10. You can test if it was successfully installed by opening python and typing `import MySQLdb` (it shouldn't say anything if import was successful)
 
 
 ### Basic check
