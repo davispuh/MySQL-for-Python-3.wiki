@@ -2,7 +2,7 @@
 * Python 3 and headers (packages: python3 and python3-dev)
 * `mysql_config` utility along with MySQL headers (libmysqlclient-dev package)
 * compiler and linker
-* Optionally [MySQL for Python 3 tarball](https://github.com/davispuh/MySQL-for-Python-3/downloads)
+* Optionally [MySQL for Python 3 tarball](https://github.com/davispuh/MySQL-for-Python-3/releases)
 
 (MySQL server nor client aren't required, in case your MySQL server are on another machine)
 
