@@ -13,9 +13,9 @@
 * install libmysqlclient-dev package and it's dependencies. which will contain `mysql_config` and MySQL headers. Also as dependencies gcc will be installed.
 `sudo apt-get install libmysqlclient-dev`
 
-You can install it directly from git with pip
+You can install it directly from git with pip3
 
-`pip install git+git://github.com/davispuh/MySQL-for-Python-3`
+`pip3 install git+git://github.com/davispuh/MySQL-for-Python-3`
 
 Or manually
 * download [MySQL for Python 3 tarball](https://github.com/davispuh/MySQL-for-Python-3/releases)
